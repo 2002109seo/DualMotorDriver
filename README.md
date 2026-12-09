@@ -157,6 +157,6 @@ DualMotorDriver/
 | 이름 | 담당 |
 |------|------|
 | **장서진** | **드라이버 A — 수동 PWM 속도 제어 (WinForms A 탭 · MotorA 펌웨어 · 초록 LED)** |
-| 팀원 **[확인필요]** | 드라이버 B — 자동 가속·감속·반복 패턴 |
+| 정원형 | 드라이버 B — 자동 가속·감속·반복 패턴 |
 
 > 공통 부분(`DualMotorDriver.ino`, `Protocol/`, `Comm/SerialLink.cs`, `MainForm`)은 두 사람이 함께 관리했습니다.
